@@ -36,7 +36,7 @@ def test_default_is_the_reference_rule_set():
     assert round(p_miss(t, 3 / 7), 2) == 0.43 and round(p_miss(t, 5 / 7), 2) == 0.20
 
 
-def test_earlier_set_reproduces_the_published_example():
+def test_earlier_set_reproduces_the_earlier_example():
     t = load("tables_2026-09")
     assert t["n"] == 8896 and t["radius"] == 5.3
     # the worked example of August and October 2026: 44 % and 19 %

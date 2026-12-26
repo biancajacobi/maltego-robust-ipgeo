@@ -372,5 +372,5 @@ the terms of each source apply to what you download or query yourself.
 
 ## How to cite
 
-See `CITATION.cff`. The DOI of the archived snapshot is added there once it
-has been issued.
+See `CITATION.cff`. 
+Doi: 10.5281/zenodo.25658015 
