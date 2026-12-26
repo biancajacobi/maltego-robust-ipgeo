@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "description": "Frozen two-branch Platt calibration S -> P(aggregation error > 100 km) for live operation of the transforms. Branch 'mobile' applies when ip-api reports mobile=true; otherwise (also when the flag is not retrievable) 'default'. p = sigmoid(a + b*S).",
+    "note_mobile": "In the mobile branch S is nearly uninformative (measured visibility limit of the consensus geometry); the branch mainly delivers the correct base rate. Curve there expectedly flat.",
+    "note_population": "Fitted on all addresses of the population, including cases with fewer than 3 effective lines; the transforms apply the curve only from 3 lines on, so P(miss | S) is slightly conservative for the served cases.",
+    "data_state": "mixed RIPE Atlas probe population after the reference rule, n=838 of 1074, tau=100 km, frozen 2026-12-26",
+    "feature": "core_w_50 (= S of the transforms, r=50 km, line-weighted)",
+    "table_set": "2026-12: populations after the reference rule (default)"
+  },
+  "tau_km": 100.0,
+  "branches": {
+    "default": {
+      "a": 1.366668,
+      "b": -3.887473,
+      "n": 754,
+      "base_rate": 0.1711,
+      "bss_insample": 0.142,
+      "bss_oof10": 0.139
+    },
+    "mobile": {
+      "a": 1.609583,
+      "b": -2.576429,
+      "n": 84,
+      "base_rate": 0.4643,
+      "bss_insample": 0.127,
+      "bss_oof10": 0.106
+    }
+  }
+}

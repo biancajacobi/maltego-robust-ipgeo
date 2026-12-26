@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "description": "Frozen per-source pseudo radii (km): global leave-one-out median of the source error from the anchor evaluation. Replaces the per-IP LOO radii in live operation, since no ground truth exists for an unknown IP. MaxMind keeps using its live-reported accuracy_radius.",
+    "data_state": "anchors dataset, n=1077 cases, as of 2026-07-17",
+    "unit": "km",
+    "table_set": "2026-09: populations before the reference rule; shipped until December 2026"
+  },
+  "radii_km": {
+    "dbip_lite": 7.0,
+    "geojs": 14.5,
+    "ip2location_lite": 3.4,
+    "ip_api": 6.2,
+    "ipapi_co": 42.3,
+    "ipinfo": 5.3,
+    "ipwho_is": 5.2,
+    "maxmind_geolite2": 14.5,
+    "reallyfreegeoip": 20.5
+  }
+}

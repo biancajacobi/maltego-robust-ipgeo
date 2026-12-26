@@ -1,0 +1,2 @@
+# In addition to ../requirements.txt:
+maltego-trx>=1.6

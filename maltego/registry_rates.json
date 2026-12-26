@@ -1,0 +1,165 @@
+{
+  "_meta": {
+    "description": "Frozen country-error rates of the aggregation (core vote L1+b) per cell registry flag x S gate for live operation of the batch tool and the transform. flag = registry country != core vote; lowmass = core mass < s_gate. p_country_miss of a cell = share of wrong country votes in that cell on the reference population. Level 'whois' (RDAP, most specific object) is the primary flag, 'delegation' (RIR delegation file) the offline fallback and the only datable level.",
+    "note_floor": "The floor (vote follows the registration, both wrong) is by construction invisible to flag AND gate; it is the lower bound of the country error that no consensus or registry signal indicates.",
+    "note_population": "Reference population is the RIPE Atlas probe pool after the reference rule (n=6,839), not the anchors: operational IPs resemble probes; on the hosting-heavy anchors the flag carries only weakly (see contrast_anchors, also after the rule). School addresses were not queried via whois.",
+    "note_cells": "The cell flag & lowmass is small (whois n=14); its rate is an order-of-magnitude hint, not a precise measure. For calibration, the rows p_miss_flag / p_miss_noflag (lift, with CI) are the robust statement.",
+    "data_state": "probe pool after the reference rule, n=6839, coding state, delegation as of 20260820, RDAP answers of 2026-09-27, frozen 2026-12-24",
+    "contrast_anchors": {
+      "whois": {
+        "n": 973,
+        "flag_n": 70,
+        "risk_ratio": 3.04,
+        "rr_ci95_iid": [
+          0.54,
+          7.59
+        ],
+        "rr_ci95_asn": [
+          0.0,
+          11.13
+        ]
+      },
+      "delegation": {
+        "n": 973,
+        "flag_n": 204,
+        "risk_ratio": 1.18,
+        "rr_ci95_iid": [
+          0.25,
+          2.97
+        ],
+        "rr_ci95_asn": [
+          0.18,
+          3.79
+        ]
+      }
+    },
+    "table_set": "2026-12: populations after the reference rule (default)"
+  },
+  "population": "probes_pool_ref",
+  "coding": "state",
+  "s_gate": 0.5,
+  "r_core_km": 50.0,
+  "level_priority": [
+    "whois",
+    "delegation"
+  ],
+  "gate_only": {
+    "rate_pct": 9.99,
+    "recall_pct": 16.4,
+    "precision_pct": 1.6
+  },
+  "levels": {
+    "whois": {
+      "estimator": "registry_rdap",
+      "snapshot": "rdap_cache",
+      "n": 6839,
+      "registry_hit_pct": 96.87,
+      "agg_hit_pct": 99.02,
+      "no_state_n": 10,
+      "flag": {
+        "rate_pct": 2.6,
+        "flag_n": 178,
+        "recall_pct": 29.9,
+        "precision_pct": 11.2
+      },
+      "floor": {
+        "agg_miss_n": 67,
+        "registry_following_n": 47,
+        "registry_following_pct_of_n": 0.687,
+        "dev_registry_wrong_n": 9,
+        "dev_registry_right_n": 11
+      },
+      "lift": {
+        "p_miss_flag_pct": 11.236,
+        "p_miss_noflag_pct": 0.706,
+        "risk_ratio": 15.92,
+        "rr_ci95_iid": [
+          9.04,
+          25.73
+        ],
+        "rr_ci95_asn": [
+          7.52,
+          30.62
+        ]
+      },
+      "cells": {
+        "flag_lowmass": {
+          "n": 14,
+          "miss_pct": 14.286,
+          "p_country_miss": 0.14286
+        },
+        "flag_highmass": {
+          "n": 164,
+          "miss_pct": 10.976,
+          "p_country_miss": 0.10976
+        },
+        "noflag_lowmass": {
+          "n": 669,
+          "miss_pct": 1.345,
+          "p_country_miss": 0.01345
+        },
+        "noflag_highmass": {
+          "n": 5992,
+          "miss_pct": 0.634,
+          "p_country_miss": 0.00634
+        }
+      }
+    },
+    "delegation": {
+      "estimator": "registry_delegated",
+      "snapshot": "20260820",
+      "n": 6839,
+      "registry_hit_pct": 92.1,
+      "agg_hit_pct": 99.02,
+      "no_state_n": 0,
+      "flag": {
+        "rate_pct": 7.49,
+        "flag_n": 512,
+        "recall_pct": 43.3,
+        "precision_pct": 5.7
+      },
+      "floor": {
+        "agg_miss_n": 67,
+        "registry_following_n": 38,
+        "registry_following_pct_of_n": 0.556,
+        "dev_registry_wrong_n": 19,
+        "dev_registry_right_n": 10
+      },
+      "lift": {
+        "p_miss_flag_pct": 5.664,
+        "p_miss_noflag_pct": 0.601,
+        "risk_ratio": 9.43,
+        "rr_ci95_iid": [
+          5.72,
+          15.2
+        ],
+        "rr_ci95_asn": [
+          4.67,
+          18.09
+        ]
+      },
+      "cells": {
+        "flag_lowmass": {
+          "n": 25,
+          "miss_pct": 16.0,
+          "p_country_miss": 0.16
+        },
+        "flag_highmass": {
+          "n": 487,
+          "miss_pct": 5.133,
+          "p_country_miss": 0.05133
+        },
+        "noflag_lowmass": {
+          "n": 658,
+          "miss_pct": 1.064,
+          "p_country_miss": 0.01064
+        },
+        "noflag_highmass": {
+          "n": 5669,
+          "miss_pct": 0.547,
+          "p_country_miss": 0.00547
+        }
+      }
+    }
+  }
+}

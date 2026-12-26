@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local credentials and downloads (never commit)
+.env
+data/db/
+data/db_*/
+data/cache/
+
+# macOS
+.DS_Store

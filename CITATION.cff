@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Robust IP geolocation for Maltego: local transforms with consensus location, calibrated risk, country vote and registry flag"
+authors:
+  - family-names: Jacobi
+    given-names: Bianca
+  - family-names: Raab-Düsterhöft
+    given-names: Antje
+  - family-names: Kellermann
+    given-names: Stefan
+version: "1.0.0"
+license: MIT
+keywords:
+  - IP geolocation
+  - Maltego
+  - OSINT
+  - digital forensics

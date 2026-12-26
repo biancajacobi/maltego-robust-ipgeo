@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "description": "Frozen per-source pseudo radii (km): global median of the source error on the RIPE Atlas anchors kept by the reference rule. Replaces per-IP radii in live operation, because no ground truth exists for an unknown IP. MaxMind keeps using the accuracy_radius it reports live.",
+    "data_state": "anchors after the reference rule, n=973 of 1077 cases, frozen 2026-12-26",
+    "unit": "km",
+    "table_set": "2026-12: populations after the reference rule (default)"
+  },
+  "radii_km": {
+    "dbip_lite": 6.8,
+    "geojs": 13.9,
+    "ip2location_lite": 3.1,
+    "ip_api": 6.2,
+    "ipapi_co": 42.3,
+    "ipinfo": 5.1,
+    "ipwho_is": 5.0,
+    "maxmind_geolite2": 13.9,
+    "reallyfreegeoip": 19.2
+  }
+}
