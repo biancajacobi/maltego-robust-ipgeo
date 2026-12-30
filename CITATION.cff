@@ -5,11 +5,13 @@ title: "Robust IP geolocation for Maltego: local transforms with consensus locat
 authors:
   - family-names: Jacobi
     given-names: Bianca
-  - family-names: Raab-Düsterhöft
-    given-names: Antje
   - family-names: Kellermann
     given-names: Stefan
-version: "1.0.2"
+  - family-names: Raab-Düsterhöft
+    given-names: Antje
+  - family-names: Labudde
+    given-names: Dirk
+version: "1.0.3"
 doi: 10.5281/zenodo.25658015
 repository-code: "https://github.com/biancajacobi/maltego-robust-ipgeo"
 license: MIT

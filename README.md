@@ -298,6 +298,10 @@ mapping does not automatically transfer to a different portfolio.
 * **S measures precision (source consensus), not accuracy.** Sources can
   agree and still be wrong — for instance when several of them share the same
   outdated dataset.
+* **IPv4 only.** The transforms take IPv4 Address entities, the registry
+  context covers IPv4 blocks, and the frozen tables were fitted on IPv4
+  addresses. The batch tool does not reject IPv6 addresses, but nothing in
+  its result is calibrated for them.
 
 ## Frozen tables and the population behind them
 
